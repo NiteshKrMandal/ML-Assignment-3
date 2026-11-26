@@ -1,0 +1,4 @@
+Model,Parameters,Best Epoch,Validation Accuracy,Test Accuracy
+Shallow MLP,3157002,37,52.38,52.78
+Deep MLP,3163082,11,55.06,52.54
+CNN,3157848,7,79.44,78.5

@@ -1,0 +1,5 @@
+Condition,Model,Parameters,Test Accuracy
+Original,Deep MLP,3163082,52.54
+Original,CNN,3157848,78.5
+Spatially Permuted,Deep MLP,3163082,52.46
+Spatially Permuted,CNN,3157848,50.12

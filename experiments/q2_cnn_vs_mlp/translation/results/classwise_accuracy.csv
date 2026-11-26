@@ -1,0 +1,41 @@
+Model,Condition,Class,Accuracy,Correct,Total
+Deep MLP,original,airplane,59.199999999999996,592,1000
+Deep MLP,original,automobile,62.8,628,1000
+Deep MLP,original,bird,42.699999999999996,427,1000
+Deep MLP,original,cat,31.8,318,1000
+Deep MLP,original,deer,44.0,440,1000
+Deep MLP,original,dog,29.5,295,1000
+Deep MLP,original,frog,56.89999999999999,569,1000
+Deep MLP,original,horse,66.7,667,1000
+Deep MLP,original,ship,67.60000000000001,676,1000
+Deep MLP,original,truck,64.2,642,1000
+Deep MLP,translated,airplane,27.3,273,1000
+Deep MLP,translated,automobile,40.5,405,1000
+Deep MLP,translated,bird,26.8,268,1000
+Deep MLP,translated,cat,28.1,281,1000
+Deep MLP,translated,deer,24.3,243,1000
+Deep MLP,translated,dog,23.5,235,1000
+Deep MLP,translated,frog,33.4,334,1000
+Deep MLP,translated,horse,24.099999999999998,241,1000
+Deep MLP,translated,ship,27.0,270,1000
+Deep MLP,translated,truck,34.5,345,1000
+CNN,original,airplane,81.8,818,1000
+CNN,original,automobile,90.8,908,1000
+CNN,original,bird,63.7,637,1000
+CNN,original,cat,64.8,648,1000
+CNN,original,deer,71.1,711,1000
+CNN,original,dog,78.4,784,1000
+CNN,original,frog,81.5,815,1000
+CNN,original,horse,78.7,787,1000
+CNN,original,ship,84.0,840,1000
+CNN,original,truck,90.2,902,1000
+CNN,translated,airplane,70.6,706,1000
+CNN,translated,automobile,66.5,665,1000
+CNN,translated,bird,51.1,511,1000
+CNN,translated,cat,55.2,552,1000
+CNN,translated,deer,39.0,390,1000
+CNN,translated,dog,66.10000000000001,661,1000
+CNN,translated,frog,55.800000000000004,558,1000
+CNN,translated,horse,54.50000000000001,545,1000
+CNN,translated,ship,58.599999999999994,586,1000
+CNN,translated,truck,70.89999999999999,709,1000

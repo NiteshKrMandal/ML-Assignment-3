@@ -1,0 +1,3 @@
+Model,Correct_to_Correct,Correct_to_Incorrect,Incorrect_to_Correct,Incorrect_to_Incorrect
+Deep MLP,1877,3377,1018,3728
+CNN,5391,2459,492,1658

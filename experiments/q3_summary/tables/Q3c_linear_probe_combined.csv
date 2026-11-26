@@ -1,0 +1,5 @@
+encoder,bottleneck,best_epoch,best_validation_accuracy,test_accuracy,test_cross_entropy
+CAE-64,64,44,38.8,39.06,1.7353622192382812
+CAE-256,256,20,51.5,51.26,1.3951468383789063
+CAE-1024,1024,42,59.7,58.9,1.2871509033203126
+Denoising-AE-1024,1024,41,59.46,58.75,1.302456982421875

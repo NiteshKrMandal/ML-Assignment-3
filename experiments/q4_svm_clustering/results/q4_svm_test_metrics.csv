@@ -1,0 +1,2 @@
+selected_kernel,C,gamma,test_accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1
+rbf,10,scale,0.5918,0.5933326206430858,0.5918,0.5918829395702303,0.5933326206430857,0.5918,0.5918829395702302

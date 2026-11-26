@@ -1,0 +1,26 @@
+Section,File,Status,Size (MB)
+SVM,results/q4_svm_comparison.csv,PRESENT,0.001
+SVM,results/q4_svm_test_metrics.csv,PRESENT,0.0
+SVM,results/q4_svm_test_classwise.csv,PRESENT,0.001
+SVM,results/q4_svm_test_predictions.npz,PRESENT,0.015
+SVM,checkpoints/q4_best_svm.joblib,PRESENT,76.533
+SVM,figures/q4_svm_kernel_comparison.png,PRESENT,0.229
+SVM,figures/q4_svm_kernel_comparison.pdf,PRESENT,0.021
+Q4(b) Boundary Analysis,results/q4b_near_boundary_test_examples.csv,PRESENT,0.001
+Q4(b) Boundary Analysis,results/q4b_pairwise_support_vectors.csv,PRESENT,0.001
+Q4(b) Boundary Analysis,figures/q4b_cat_dog.png,PRESENT,0.11
+Q4(b) Boundary Analysis,figures/q4b_automobile_truck.png,PRESENT,0.111
+Q4(b) Boundary Analysis,figures/q4b_bird_deer.png,PRESENT,0.102
+Q4(b) Boundary Analysis,figures/q4b_difficult_class_pair_visualization.png,PRESENT,0.275
+Q4(c) Clustering,results/q4c_kmeans_validation_comparison.csv,PRESENT,0.0
+Q4(c) Clustering,results/q4c_final_clustering_metrics.csv,PRESENT,0.0
+Q4(c) Clustering,results/q4c_test_cluster_contingency.csv,PRESENT,0.0
+Q4(c) Clustering,results/q4c_test_cluster_sizes.csv,PRESENT,0.0
+Q4(c) Clustering,results/q4c_test_cluster_assignments.npz,PRESENT,0.007
+Q4(c) Clustering,results/q4c_svm_vs_clustering_comparison.csv,PRESENT,0.0
+Q4(c) Clustering,results/q4c_classwise_svm_vs_clustering.csv,PRESENT,0.0
+Q4(c) Clustering,results/q4c_validation_aligned_test_predictions.npz,PRESENT,0.024
+Q4(c) Clustering,clustering/q4c_best_kmeans.joblib,PRESENT,0.086
+Preprocessing and Reproducibility,preprocessing/CAE-1024_train_scaler.npz,PRESENT,0.008
+Preprocessing and Reproducibility,preprocessing/q4_fixed_svm_subset.npz,PRESENT,0.015
+Preprocessing and Reproducibility,preprocessing/q4_feature_image_mapping.npz,PRESENT,0.242

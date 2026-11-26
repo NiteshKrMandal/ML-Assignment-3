@@ -1,0 +1,5 @@
+condition,correct,total,accuracy_percent,cross_entropy_loss
+clean,7850,10000,78.5,0.7050094259262085
+corrupted,6687,10000,66.87,1.1437247667312622
+clean_ae_reconstruction,5868,10000,58.68,1.4421845413208008
+denoising_ae_reconstruction,5812,10000,58.12,1.508432309341431

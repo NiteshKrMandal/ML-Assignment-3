@@ -1,0 +1,2 @@
+model,bottleneck,checkpoint_epoch,recorded_val_mse,verified_val_mse,test_mse
+CAE-1024,1024,38,0.047011639428138734,0.0470116384824117,0.046723764785130815

@@ -1,0 +1,4 @@
+condition,test_mse
+corrupted,0.0625073252836863
+clean_ae_reconstruction,0.0601904275099436
+denoising_ae_reconstruction,0.0505348910808563
