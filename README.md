@@ -120,8 +120,14 @@ Cached Q3 feature arrays are excluded because they can be regenerated
 from the encoder checkpoints and notebook workflow.
 
 Some large checkpoints are handled separately because of GitHub file-size
-limits. Their external download locations and instructions must be
-provided before claiming complete reproduction from this repository.
+limits.  
+File: denoising_ae_best.pth
+Download: [denoising_ae_best.pth](https://github.com/NiteshKrMandal/ML-Assignment-3/releases/download/v1.0/denoising_ae_best.pth)
+After downloading, place the checkpoint in:
+
+experiments/q3_denoising/checkpoints/denoising_ae_best.pth
+
+The notebook uses this checkpoint for the Q3b denoising autoencoder evaluation and Q3c representation experiments.
 
 ## Reproducibility Notes
 
