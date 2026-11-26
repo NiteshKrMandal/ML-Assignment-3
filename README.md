@@ -138,6 +138,3 @@ The notebook uses this checkpoint for the Q3b denoising autoencoder evaluation a
 - Q4 clustering uses the fixed 10,000-sample training subset.
 - Results may vary across hardware and library versions.
 
-## Academic Use
-
-Prepared for Machine Learning Assignment 3.
